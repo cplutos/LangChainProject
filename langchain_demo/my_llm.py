@@ -36,3 +36,9 @@ llm = ChatOpenAI(
 #     base_url=LOCAL_BASE_URL,
 #     extra_body={'chat_template_kwargs':{'enable_thinking': False}}
 # )
+
+multiModal_llm = ChatOpenAI(  # 多模态大模型
+    model='qwen-omni-3b',
+    api_key='xx',
+    base_url=LOCAL_BASE_URL,
+)
